@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**imrankaleel-dev/imrankaleel-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Imran 👋
 
-Here are some ideas to get you started:
+Full-stack developer passionate about building scalable, user-focused web applications and turning ideas into real products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+- Frontend: React.js, JavaScript, HTML, CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB, PostgreSQL, SQLite
+- Tools: Git, GitHub, AWS
+
+## 🌱 Currently Exploring
+- Backend architecture & scalability
+- AI-assisted development workflows
+- Performance optimization
+
+## 💡 What I Enjoy
+- Building real-world projects
+- Writing clean and maintainable code
+- Learning modern technologies
+- Solving practical problems through software
+
+## 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/imran-kaleel
